@@ -1,0 +1,4 @@
+node_modules/
+cardgame.sqlite
+.env
+npm-debug.log
